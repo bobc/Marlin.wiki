@@ -1,6 +1,6 @@
 # Guidelines for adding a new HAL target
 
-## Edit HAL/HAL.h and HAL/spi_pins h to add your target. 
+## Edit HAL/HAL.h and HAL/HAL_spi_pins h to add your target. 
 
 If the target uses an Arduino compatible core, use a define like ARDUINO_ARCH_target. If the HAL is a direct port to the target CPU, use a define like ARCH_target.
 
