@@ -8,17 +8,15 @@ Pin usage is generally *not* part of the HAL, that stays in pins_xxx, except whe
 
 Subfolders are used to separate HAL targets, this feature is supported by Arduino IDE but subfolders must be in "src".
 
-Note: this PR includes Due support from https://github.com/esenapaj/Marlin which I have re-factored.
-
-If there are any copyright attributions that need adding, please let me know.
-
 ## Building
 
-Code compiles for AVR and Due using Arduino IDE v 1.6.13 with packages:
+Code MUST build for AVR and Due using Arduino IDE v 1.6.13 with packages:
 -  Arduino AVR Boads 1.6.15
 -  Arduino SAM Boards 1.6.7
 
-Code compiles for Due using Eclipse Mars and Jantje Arduino plugin v3.0.0
+* or later versions.
+
+Code should build for Due using Eclipse Mars and Jantje Arduino plugin v3.0.0
 
 To build for AVR targets ARCH_ARDUINO_AVR must be defined
 To build for Due targets, ARCH_ARDUINO_SAM must be defined
