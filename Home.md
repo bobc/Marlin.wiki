@@ -1,9 +1,5 @@
 **== Work In Progress ==**
 
-**NB Not tested!**
-
-Here is first part of HAL. The goal of this PR is to get a clean and complete as possible HAL implementation for AVR and Due targets.
-
 ## General Principles
 
 All code that is CPU specific (generally any code that refers to an SFR), should be in the HAL folder for that target. 
