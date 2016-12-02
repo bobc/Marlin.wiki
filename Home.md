@@ -2,7 +2,7 @@
 
 ## Edit HAL/HAL.h and HAL/spi_pins h to add your target. 
 
-If the target uses an Arduino compatible code, use a define like ARDUINO_ARCH_target. If the HAL is a direct port to the target CPU, use a define like ARCH_target.
+If the target uses an Arduino compatible core, use a define like ARDUINO_ARCH_target. If the HAL is a direct port to the target CPU, use a define like ARCH_target.
 
 ## Create folder HAL/HAL_target
 
